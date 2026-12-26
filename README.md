@@ -1,8 +1,15 @@
-# AI Knowledge Workflow · 多 AI 工作日志与知识管理
+# Waymark · 让多个 AI 共用一个长期记忆库
 
 把日常工作沉淀成有证据、能追溯、可以被多个 AI 复用的私人知识库。
 
 今天做完一项工作，记录到当周的周卡，并附上支持结论的证据。明天更换 AI，它先读已有的结论和未完成任务；月底或年底，直接让 AI 根据日期范围扫描周卡、项目和证据，生成日报、周报、月报、半年报、年报。不必回忆几个月前做过什么。完整、准确的底稿与证据通常能提高总结的覆盖率与可核实性；遗漏的工作或未验证的结果仍须标明，不凭空补全。
+
+
+> Waymark 是由 [星桥 AstraBridge](https://astrabridgeapi.com/) 分享并持续维护的开放工作流。规则与模板可免费使用，不绑定任何 AI 模型、办公软件或 API 服务。
+>
+> [阅读原文：Waymark，让多个 AI 共用一个长期记忆库](https://docs.astrabridgeapi.com/practice/ai-knowledge-workflow/)
+>
+> 如果这套方法对你有帮助，欢迎给项目点个 Star、分享你的使用经验；如果你也需要多模型 API 服务，欢迎访问 [星桥 AstraBridge 官网](https://astrabridgeapi.com/) 支持我们。感谢支持！
 
 ## 快速开始：把本页交给你的 AI
 
